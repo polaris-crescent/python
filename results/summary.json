@@ -1,0 +1,12 @@
+{
+  "class_size": 50,
+  "prizes": 5,
+  "rounds": 1000,
+  "total_draws": 50000,
+  "seed": 20261219,
+  "theory_win_rate_per_position": 0.1,
+  "sim_win_rate_min": 0.086,
+  "sim_win_rate_max": 0.122,
+  "chi_square": 35.46,
+  "chi_square_p": 0.9264551879431762
+}
