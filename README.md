@@ -31,6 +31,8 @@ python3 -m unittest discover -s tests        # 自检（13 项）
 ```
 
 只依赖 Python 3.11 标准库；`--plot` 需要 matplotlib（可选，缺了会跳过图表）。
+图表同时输出 PNG 与 SVG：仓库里放的是 SVG，因为本工具链只能按文本推送文件，
+PNG 二进制推上去会损坏，需要的话在本地跑一次 `--plot` 就能生成。
 
 ## 文件结构
 
@@ -42,8 +44,8 @@ data/rounds.csv        每轮 5 个中奖位置（1000 行）
 data/position_counts.csv 每个位置的命中轮数与胜率
 results/report.md      模拟报告（自动生成）
 results/strategy_report.md 策略报告（自动生成）
-results/positions.png  位置分布直方图
-results/first_last.png 首个/末个大奖位置分布
+results/positions.svg   位置分布直方图（SVG，浏览器/GitHub 直接可看）
+results/first_last.svg  首个/末个大奖位置分布
 ```
 
 ## 为什么没有更优策略（数学解释）
